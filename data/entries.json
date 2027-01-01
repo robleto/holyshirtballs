@@ -5939,5 +5939,179 @@
       "Christ almighty",
       "Heaven above"
     ]
+  },
+  {
+    "id": "174",
+    "slug": "bantha-poodoo",
+    "term": "Bantha poodoo",
+    "englishEquivalent": "Shit / Crap / Bantha fodder",
+    "phoneticPronunciation": "BAN-thah POO-doo",
+    "partOfSpeech": "noun/interjection",
+    "franchise": "Star Wars",
+    "medium": "Film",
+    "category": "Expletive",
+    "severity": "Moderate",
+    "notableSpeaker": "Jabba the Hutt, various characters",
+    "firstAppearance": "Star Wars: Episode VI - Return of the Jedi (1983)",
+    "shortDescription": "A Huttese phrase meaning 'bantha fodder' or excrement. Jabba famously uses it as a dismissive insult. Combines a real Star Wars animal (banthas) with a Huttese scatological term.",
+    "etymologyNarrative": "Banthas are large, shaggy pack animals used across the Star Wars galaxy, particularly on Tatooine. 'Poodoo' is Huttese for excrement. Combining them creates a scatological insult referencing these creatures' waste. Jabba uses it to dismiss Leia and others.",
+    "semanticDriftTimeline": "Stable as a Huttese insult throughout Star Wars media. Used by Hutts and those familiar with Huttese. The phrase has expanded in fan culture as one of the more memorable Star Wars expletives.",
+    "usageHistoryNarrative": "Return of the Jedi (1983). Used in various Star Wars novels, comics, and games. One of the few Huttese phrases that crossed into broader Star Wars vocabulary beyond Tatooine-specific contexts.",
+    "tabooTrajectoryNarrative": "A moderate scatological insult. In Huttese culture, it carries similar weight to 'shit' in English. Its use by a crime lord like Jabba adds threatening context beyond the literal meaning.",
+    "regionalNotes": "Huttese in origin, used on Hutt-controlled worlds like Tatooine. Other species adopt it when speaking Huttese or when influenced by Hutt culture.",
+    "exampleQuote": {
+      "text": "You bantha poodoo! I was going to feed you to my pet rancor!",
+      "source": "Star Wars: Return of the Jedi"
+    },
+    "relatedWords": [
+      "Druk",
+      "Dren",
+      "Felgercarb"
+    ],
+    "realWorldEuphemisms": [
+      "Crap",
+      "Shit",
+      "Dung",
+      "Bullshit"
+    ]
+  },
+  {
+    "id": "175",
+    "slug": "son-of-a-mynock",
+    "term": "Son of a mynock",
+    "englishEquivalent": "Son of a bitch / Bastard",
+    "phoneticPronunciation": "SUN of a MY-nok",
+    "partOfSpeech": "noun (insult)",
+    "franchise": "Star Wars",
+    "medium": "Film",
+    "category": "Insult",
+    "severity": "Moderate",
+    "notableSpeaker": "Various characters across Star Wars media",
+    "firstAppearance": "Star Wars expanded universe / various media",
+    "shortDescription": "An insult comparing someone to the offspring of a mynock — parasitic, energy-driving creatures. In the Star Wars universe, mynocks are regarded as pests, making this a degrading insult.",
+    "etymologyNarrative": "Mynocks are silicon-based parasites that attach to starships and drain their power cables. They're universally loathed throughout the galaxy. Calling someone a 'son of a mynock' associates them with these destructive pests, implying parasitic or nuisance behavior.",
+    "semanticDriftTimeline": "Used consistently across Star Wars novels, comics, and games. Less common in the films but appears frequently in expanded universe material where more casual dialogue can be developed.",
+    "usageHistoryNarrative": "Used throughout Star Wars expanded universe materials (novels, comics, games from the 1990s onward). Part of the broader Star Wars vocabulary of creature-based insults alongside 'nerf herder.'",
+    "tabooTrajectoryNarrative": "A moderate insult. More degrading than 'nerf herder' but less severe than Huttese slurs like 'sleemo.' Functions as a general-purpose insult rather than a hate speech term.",
+    "regionalNotes": "Used galaxy-wide by various species. Mynocks are a universal pest, so the insult translates across cultures.",
+    "exampleQuote": {
+      "text": "You son of a mynock! You sabotaged the hyperdrive!",
+      "source": "Star Wars expanded universe"
+    },
+    "relatedWords": [
+      "Nerf herder",
+      "Sithspawn",
+      "Son of a bantha"
+    ],
+    "realWorldEuphemisms": [
+      "Son of a bitch",
+      "Bastard",
+      "Parasite",
+      "Pest"
+    ]
+  },
+  {
+    "id": "176",
+    "slug": "supes",
+    "term": "Supes",
+    "englishEquivalent": "Superheroes (as a slur)",
+    "phoneticPronunciation": "SOOZ",
+    "partOfSpeech": "noun (slur)",
+    "franchise": "The Boys",
+    "medium": "TV",
+    "category": "Insult",
+    "severity": "Extreme",
+    "notableSpeaker": "Billy Butcher, Homelander, various characters",
+    "firstAppearance": "The Boys comic series (2006) / Amazon series (2019)",
+    "shortDescription": "A derogatory term for superheroes in The Boys universe. What would be a neutral descriptor in our world becomes a slur in this setting, reflecting public resentment toward superpowered beings who are above the law.",
+    "etymologyNarrative": "Shortened from 'superheroes.' In a world where superpowered individuals are corporate-sponsored celebrities who commit crimes with impunity, the term 'supes' is used with the same contempt as real-world slurs for privileged groups. Homelander himself uses it dismissively about other heroes.",
+    "semanticDriftTimeline": "Stable as a slur throughout the comic and TV series. The show explores how this term reflects class resentment and power dynamics between supes and regular humans.",
+    "usageHistoryNarrative": "The Boys comics (2006-2012). Amazon TV series (2019-present). The term is used constantly, with different characters infusing it with different levels of contempt.",
+    "tabooTrajectoryNarrative": "Functions as a slur that both dehumanizes and expresses real-world social resentment. The show uses it to explore how language reflects power structures — supes literally have more rights than regular people, and the slur marks that divide.",
+    "regionalNotes": "Used globally in The Boys universe. Billy Butcher uses it with maximum hatred; regular citizens use it with fear and resentment; some supes reclaim it.",
+    "exampleQuote": {
+      "text": "I don't give a toss about your supes, mate. They're all the same.",
+      "source": "The Boys"
+    },
+    "relatedWords": [
+      "Capes",
+      "Toaster",
+      "Mutie"
+    ],
+    "realWorldEuphemisms": [
+      "Superhero",
+      "Cape",
+      "Powered person"
+    ]
+  },
+  {
+    "id": "177",
+    "slug": "keelah-se-lai",
+    "term": "Keelah se'lai",
+    "englishEquivalent": "By the homeworld I hope to see one day / God help us",
+    "phoneticPronunciation": "KEE-lah say-LIE",
+    "partOfSpeech": "interjection/oath",
+    "franchise": "Mass Effect",
+    "medium": "Game",
+    "category": "Oath",
+    "severity": "Mild",
+    "notableSpeaker": "Tali'Zorah nar Rayya, various Quarians",
+    "firstAppearance": "Mass Effect (2007)",
+    "shortDescription": "A Quarian spiritual oath meaning 'by the homeworld I hope to see one day.' Tali uses it frequently in moments of hope, despair, or determination. It's both a prayer and an exclamation.",
+    "etymologyNarrative": "The Quarians are a nomadic species who lost their homeworld to the Geth three centuries ago. They now live on the Migrant Fleet, a massive collection of starships. 'Keelah se'lai' expresses their central hope — to one day return to their ancestral home. Using it as an oath is like saying 'God willing' or 'for God's sake,' but with specific cultural meaning.",
+    "semanticDriftTimeline": "Consistent throughout the Mass Effect trilogy (2007-2012). Tali uses it in different emotional contexts — sometimes in hope, sometimes in despair. The word's emotional weight shifts based on context.",
+    "usageHistoryNarrative": "Mass Effect (2007), Mass Effect 2 (2010), Mass Effect 3 (2012). Tali's signature phrase. Other Quarians use it less frequently, making it feel particularly associated with her character.",
+    "tabooTrajectoryNarrative": "Not truly profane — it's a spiritual oath. But it carries immense emotional weight in the Quarian community. For Tali specifically, saying 'Keelah se'lai' often signals moments of vulnerability or deep feeling.",
+    "regionalNotes": "Quarian-specific. Other species understand it but don't use it. The Migrant Fleet culture treats this phrase with reverence.",
+    "exampleQuote": {
+      "text": "Keelah se'lai, we will reclaim our home.",
+      "source": "Mass Effect"
+    },
+    "relatedWords": [
+      "By the Maker",
+      "Seven Hells",
+      "Light"
+    ],
+    "realWorldEuphemisms": [
+      "God willing",
+      "For God's sake",
+      "By the grace of God",
+      "God help us"
+    ]
+  },
+  {
+    "id": "178",
+    "slug": "by-the-maker",
+    "term": "By the Maker",
+    "englishEquivalent": "Oh God / For God's sake",
+    "phoneticPronunciation": "by the MAY-ker",
+    "partOfSpeech": "interjection/oath",
+    "franchise": "Dragon Age",
+    "medium": "Game",
+    "category": "Oath",
+    "severity": "Mild",
+    "notableSpeaker": "Andrastian characters across Thedas",
+    "firstAppearance": "Dragon Age: Origins (2009)",
+    "shortDescription": "An Andrastian oath invoking the Maker, the deity in the Dragon Age universe's dominant religion. Used like 'Oh God' or 'For God's sake' in real-world speech. Common among human characters and followers of the Chantry.",
+    "etymologyNarrative": "The Maker is the creator deity in Andrastian theology, the dominant religion of human nations in Thedas. The Chantry teaches that the Maker created the world and then abandoned it after humans turned from him. Invoking the Maker's name is blasphemous but extremely common, like 'God' in English.",
+    "semanticDriftTimeline": "Stable throughout the Dragon Age series (2009-2014). Used by human characters, especially Andrastians. Dwarves, Qunari, and Dalish elves have their own different oaths.",
+    "usageHistoryNarrative": "Dragon Age: Origins (2009), Dragon Age II (2011), Dragon Age: Inquisition (2014). Part of the rich religious vocabulary system that includes 'By the ashes,' 'Andraste's ass,' and others.",
+    "tabooTrajectoryNarrative": "Mild blasphemy. The Chantry disapproves of casual Maker-invocation, but it's so universal that no one actually refrains. The sheer frequency of its use shows how profanity often defeats religious injunctions.",
+    "regionalNotes": "Used primarily by Andrastian humans (Ferelden, Orlais, etc.). Dwarves use 'Stone,' Dalish elves use 'Mythal,' and Qunari have different terms entirely. This oath signals the speaker's cultural and religious background.",
+    "exampleQuote": {
+      "text": "By the Maker, what have those darkspawn done now?",
+      "source": "Dragon Age"
+    },
+    "relatedWords": [
+      "Keelah se'lai",
+      "Seven Hells",
+      "Light"
+    ],
+    "realWorldEuphemisms": [
+      "Oh God",
+      "For God's sake",
+      "Good Lord",
+      "Christ almighty"
+    ]
   }
 ]
