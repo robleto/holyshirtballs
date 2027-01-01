@@ -1,5 +1,6 @@
 import type { GetStaticPaths, GetStaticProps, NextPage } from 'next';
 import Head from 'next/head';
+import { SITE_URL } from '@/lib/site';
 import Link from 'next/link';
 import { useState } from 'react';
 import type { Entry, SemanticDriftEntry } from '@/types/entry';
@@ -74,7 +75,7 @@ function SemanticTimeline({ data }: { data: SemanticDriftEntry[] | string }) {
 
 function SharePanel({ entry }: { entry: Entry }) {
   const [copied, setCopied] = useState(false);
-  const pageUrl = `https://holyshirtballs.fyi/entry/${entry.slug}`;
+  const pageUrl = `${SITE_URL}/entry/${entry.slug}`;
   const enc = encodeURIComponent;
 
   const shortText   = `"${entry.term}" (${entry.franchise}) ≈ "${entry.englishEquivalent}" — fictional ${entry.category.toLowerCase()}`;

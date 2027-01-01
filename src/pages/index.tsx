@@ -42,6 +42,11 @@ const Home: NextPage<HomeProps> = ({
     <>
       <Head>
         <title>HolyShirtBalls &mdash; The Fictional Profanity Dictionary</title>
+        <meta property="og:title" content="HolyShirtBalls — The Fictional Profanity Dictionary" />
+        <meta
+          property="og:description"
+          content={`${entryCount} made-up swear words, curses, insults, and taboo expressions from ${franchiseCount} franchises.`}
+        />
         <meta
           name="description"
           content={`${entryCount} made-up swear words, curses, insults, and taboo expressions from ${franchiseCount} franchises. The internet's most studied archive of fictional profanity.`}

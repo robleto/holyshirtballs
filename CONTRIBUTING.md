@@ -6,7 +6,7 @@ Thank you for helping grow the archive! This guide covers everything you need to
 
 ## Before You Start
 
-1. Check [`/browse`](https://holyshirtballs.fyi/browse) or search `data/entries.json` to confirm the entry doesn't already exist.
+1. Check [`/browse`](https://holyshirtballs.com/browse) or search `data/entries.json` to confirm the entry doesn't already exist.
 2. Entries must be **fictional profanity** — words invented by writers for fictional universes. Real-world slang, however colourful, is out of scope.
 3. The entry must have a **documented source** (specific episode, chapter, issue number, etc.).
 
