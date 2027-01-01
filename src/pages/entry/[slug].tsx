@@ -192,6 +192,12 @@ const EntryPage: NextPage<EntryPageProps> = ({ entry, related, franchiseCount, f
         <meta name="description" content={entry.shortDescription} />
         <meta property="og:title" content={`${entry.term} — HolyShirtBalls`} />
         <meta property="og:description" content={entry.shortDescription} />
+        <meta key="og:image" property="og:image" content={`${SITE_URL}/og/${entry.slug}.png`} />
+        <meta
+          key="og:image:alt"
+          property="og:image:alt"
+          content={`${entry.term} (${entry.franchise}). Means: ${entry.englishEquivalent}`}
+        />
       </Head>
 
       <div className="max-w-4xl mx-auto px-4 py-10">
